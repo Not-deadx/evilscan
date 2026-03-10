@@ -2,7 +2,7 @@
 
 > **[!] For authorized security testing only. Unauthorized use is illegal.**
 
-A production-ready, modular Python reconnaissance CLI framework built for **Kali Linux** and professional bug bounty workflows.
+modular Python reconnaissance CLI framework built for **Kali Linux** and professional bug bounty workflows.
 
 ---
 
